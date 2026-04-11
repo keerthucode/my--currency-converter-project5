@@ -36,7 +36,7 @@ It allows users to convert currencies using real-time exchange rates.
 ## 📦 Installation
 
 ### 1️⃣ Create Project
-```bash
+
 npm create vite@latest currency-converter --template react
 
 2️⃣ Move to Project Folder
