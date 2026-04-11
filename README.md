@@ -134,6 +134,9 @@ npm run deploy
 👨‍💻 Author
 
 Nair Keerthana
+
+GitHub: https://github.com/keerthucode
+
 ---
 
 ## 📄 License
