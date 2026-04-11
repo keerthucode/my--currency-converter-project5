@@ -1,4 +1,4 @@
-# 💱 Currency Converter App
+# 💱 Currency Converter Web App
 
 A simple and responsive **Currency Converter Web App** built using **React (Vite)**.  
 It allows users to convert currencies using real-time exchange rates.
