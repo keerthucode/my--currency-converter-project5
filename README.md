@@ -90,6 +90,8 @@ currency-converter/
 
 📸 Project Screenshots
 
+<img width="682" height="526" alt="{4F346F46-F3FC-4492-9595-9B6A7FE4392D}" src="https://github.com/user-attachments/assets/47ab2632-71aa-4358-b82f-8ebcbe87a223" />
+
 
 ---
 
@@ -98,6 +100,8 @@ currency-converter/
 🌐 GitHub Pages
 
 npm install gh-pages --save-dev
+
+base: '/currency-converter/'   // your repo name
 
 Add to package.json:
 
