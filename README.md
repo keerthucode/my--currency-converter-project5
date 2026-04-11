@@ -1,18 +1,137 @@
-# React + Vite
+# 💱 Currency Converter App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Currency Converter Web App** built using **React (Vite)**.  
+It allows users to convert currencies using real-time exchange rates.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+👉 
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 💱 Convert between multiple currencies (USD, INR, EUR, GBP, JPY)
+- 🔄 Swap currencies instantly
+- ⚡ Real-time exchange rate API integration
+- 🎯 Clean and minimal UI
+- 📱 Fully responsive design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- React (Vite)
+  
+- JavaScript (ES6)
+  
+- Axios
+  
+- CSS3
+
+---
+
+## 📦 Installation
+
+### 1️⃣ Create Project
+```bash
+npm create vite@latest currency-converter --template react
+
+2️⃣ Move to Project Folder
+
+cd currency-converter
+
+3️⃣ Install Dependencies
+
+npm install
+
+npm install axios
+
+npm install react-select
+
+npm install react-icons
+
+▶️ Run Project
+
+npm run dev
+
+Open:
+
+http://localhost:5173
+
+---
+
+🌍 API Used
+
+https://open.er-api.com/v6/latest
+
+---
+
+📁 Project Structure
+
+currency-converter/
+
+│
+├── src/
+
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│
+├── index.html
+
+├── package.json
+
+└── vite.config.js
+
+---
+
+📸 Project Screenshots
+
+
+---
+
+🚀 Deployment Guide
+
+🌐 GitHub Pages
+
+npm install gh-pages --save-dev
+
+Add to package.json:
+
+"homepage": "https://keerthucode.github.io/my-currency-converter-project5",
+
+Add scripts:
+
+"predeploy": "npm run build",
+
+"deploy": "gh-pages -d dist"
+
+Deploy:
+
+npm run deploy
+
+---
+
+📌 Future Improvements
+
+🌍 Add all world currencies
+
+📊 Add exchange rate charts
+
+💾 Save conversion history
+
+🎨 Improve UI animations
+
+---
+
+👨‍💻 Author
+
+Nair Keerthana
+---
+
+## 📄 License
+
+This project is open source
