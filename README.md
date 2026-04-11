@@ -101,11 +101,11 @@ currency-converter/
 
 npm install gh-pages --save-dev
 
-base: '/currency-converter/'   // your repo name
+base: '/my--currency-converter-project5/'   // your repo name
 
 Add to package.json:
 
-"homepage": "https://keerthucode.github.io/my-currency-converter-project5",
+"homepage": "https://keerthucode.github.io/my--currency-converter-project5",
 
 Add scripts:
 
